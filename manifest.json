@@ -1,0 +1,34 @@
+{
+  "Product": "Hash",
+  "Version": "0.1.0",
+  "Generated": "2026-08-05",
+  "Files": [
+    {
+      "Path": "hash_update.ps1",
+      "SHA256": "7B99566489EF880A7B78C18E9BAC9BE30D751565C15EDD194F34EBADFC0E1EA7",
+      "SourceUrl": "hash_update.ps1"
+    },
+    {
+      "Path": "hash_sign.py",
+      "SHA256": "55090D991EDEF1C99C20A1CADB26FDB1CCE2040218AA6B831337A2996015C646",
+      "SourceUrl": "hash_sign.py"
+    },
+    {
+      "Path": "ci_check.ps1",
+      "SHA256": "A57BCF4555F0791D7A8B6C637D8EB4E13309E575374A08D8B3CB2F719630A95E",
+      "SourceUrl": "ci_check.ps1"
+    },
+    {
+      "Path": "test_apply_e2e.ps1",
+      "SHA256": "1EDCFAA8470700BE161B5F781A1431596D78BFB8CC70D26E7DCC9B4ED6BEAE9C",
+      "SourceUrl": "test_apply_e2e.ps1"
+    },
+    {
+      "Path": "README.md",
+      "SHA256": "DCA9BF221D764CFE036C2C8CAA903D7119E5FE2D802CD6F773676AE98E2FA167",
+      "SourceUrl": "README.md"
+    }
+  ],
+  "Signature": "PK3n8iGHjRlnpBflXZGc2PYfUrDjR7z9JXeP8yrajkecxIlUzxfA7a8YQ0JiBUnJozGfAFsR+nHODSZmIKppAw==",
+  "PublicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAfRr+VOK4i1T2cduFmzZnS1evP65Ek1v3l0CxgVksh3g=\n-----END PUBLIC KEY-----\n"
+}

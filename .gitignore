@@ -1,0 +1,12 @@
+# Hash.Update - gitignore
+# Klucz prywatny NIGDY nie trafia do repo (tylko do podpisywania lokalnego)
+keys/
+
+# Backupy i logi runtime
+hash_update_backup_*/
+logs/
+*.log
+
+# Tymczasowe
+_tmp_*/
+*.tmp
