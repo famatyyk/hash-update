@@ -10,3 +10,4 @@ logs/
 # Tymczasowe
 _tmp_*/
 *.tmp
+.secrets/
